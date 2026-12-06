@@ -1,0 +1,25 @@
+﻿sampled_for,split,pos_id,context,target,target_train_count,in_vocab,bigram_top3,trigram_top3,gpt2_top3,bigram_hit,trigram_hit,gpt2_hit,cause,notes
+bigram_error,casual,tw_val_123_0#16,"... , nash is life but skash ( skylynn and nash ) videos",are,13222,TRUE,for and of,for and of,are of and,FALSE,FALSE,TRUE,needs-longer-context,
+bigram_error,casual,tw_val_123_0#9,""" nash is bae , nash is life but",skash,<3,FALSE,the was it,it he can,it nash the,FALSE,FALSE,FALSE,unseen-word,
+bigram_error,casual,tw_val_261_1#4,"<user> hey karm ,",will,2384,TRUE,and the but,and the a,you i what,FALSE,FALSE,FALSE,context-mismatch,
+bigram_error,casual,tw_val_578_0#3,""" i don't",get,1004,TRUE,and in of,and the of,know think want,FALSE,FALSE,FALSE,unknown-context,"bigram guesses match its unknown-word guesses; ""don't"" not in n-gram vocabulary (wikitext splits it as don ' t); confirmed"
+bigram_error,casual,tw_val_613_0#7,as long as i get dunkin tomorrow,morning,505,TRUE,and is we,and is we,and night i,FALSE,FALSE,FALSE,plausible-alternative,
+gpt2_error,casual,tw_val_1785_1#6,i got laid last night bc,of,167402,TRUE,and liberal the,and the to,he i it,FALSE,FALSE,FALSE,slang-informal,“bc of” is tweet shorthand for “because of”; gpt2 guessed pronouns
+gpt2_error,casual,tw_val_123_0#1,"""",nash,215,TRUE,the and a,the in and,and the to,FALSE,FALSE,FALSE,name,
+gpt2_error,casual,tw_val_1936_0#7,digne and falque caused juventus real problems,down,2426,TRUE,with and of,with and of,in with for,FALSE,FALSE,FALSE,plausible-alternative,
+gpt2_error,casual,tw_val_617_1#1,happy,camper,<3,FALSE,working to with,working to with,to and with,FALSE,FALSE,FALSE,unseen-word,
+gpt2_error,casual,tw_val_1898_0#16,... <user> video john cena lectures nikki bella about the laundry hampers :,total,1323,TRUE,the a he,the a in,http i https,FALSE,FALSE,FALSE,name,likely a show or product name; not sure
+success_gpt2,casual,tw_val_946_0#6,conor mcgregor was reportedly fight with,a,109008,TRUE,the a his,the a children,a the his,TRUE,TRUE,TRUE,,very common word; all three models correct
+success_gpt2,casual,tw_val_533_0#4,yo don't ever say,that,42882,TRUE,that the it,that the it,anything that goodbye,TRUE,TRUE,TRUE,,fixed phrase “don’t ever say that”; all three correct
+bigram_error,formal,wt_val_962_2#19,"... in january 1997 , together with 55 cancri b and the planet",orbiting,25,TRUE,x in was,x in was,was is of,FALSE,FALSE,FALSE,rare-word,
+bigram_error,formal,wt_val_213_3#21,"... the state , the city is the leader in a nine county",regional,297,TRUE,and in of,and the of,district council and,FALSE,FALSE,FALSE,plausible-alternative,
+bigram_error,formal,wt_val_1887_4#17,"... these pākehā players the team was renamed from the "" new zealand",maori,5,TRUE,and mounted in,and mounted in,of to in,FALSE,FALSE,FALSE,name,
+bigram_error,formal,wt_val_1726_2#18,... that germany ' s actions constitute government and societal discrimination against minority,religious,533,TRUE,of leader groups,of leader in,groups people communities,FALSE,FALSE,FALSE,plausible-alternative,
+bigram_error,formal,wt_val_1676_4#34,"... democratic republic ; most adherents are found in baden - württemberg ,",bavaria,12,TRUE,and the but,who several and,and die or,FALSE,FALSE,FALSE,name,
+gpt2_error,formal,wt_val_671_0#21,... cloverleaf interchange built in the 1960s that caused a severe bottleneck by,narrowing,13,TRUE,the a his,the a of,the a using,FALSE,FALSE,FALSE,rare-word,
+gpt2_error,formal,wt_val_2697_12#13,"... krabs , who is appalled by their use of the words ,",makes,563,TRUE,and the but,the and a,and said are,FALSE,FALSE,FALSE,plausible-alternative,
+gpt2_error,formal,wt_val_579_1#17,"... belly and his wife martha spent in the city , they encountered",racially,11,TRUE,the in a,the heavy in,a the him,FALSE,FALSE,FALSE,rare-word,
+gpt2_error,formal,wt_val_2393_1#3,blythe said that,people,3026,TRUE,the he it,the he it,the he it,FALSE,FALSE,FALSE,plausible-alternative,
+gpt2_error,formal,wt_val_2730_0#3,the relationship between,war,4413,TRUE,the them two,the a an,the a these,FALSE,FALSE,FALSE,plausible-alternative,
+success_gpt2,formal,wt_val_820_2#5,calopus ( named by karsten,in,134000,TRUE,and in of,and the in,and in at,TRUE,TRUE,TRUE,,common preposition after “named by karsten”; all three correct
+success_gpt2,formal,wt_val_2816_7#17,... were subsequently used to help put down a nationalist revolt in egypt,in,134000,TRUE,and in for,and to for,and in that,TRUE,FALSE,TRUE,,"common word; bigram and gpt2 correct, trigram missed"
