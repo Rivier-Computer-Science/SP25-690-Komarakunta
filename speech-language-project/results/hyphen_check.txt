@@ -1,0 +1,22 @@
+
+formal: 30 of 3066 scored words come right after '-' (1.0%)
+  model       after -  all others
+  bigram        0.033       0.261
+  trigram       0.367       0.283
+  gpt2          0.100       0.342
+    e.g. ... and a twenty - [nine]  gpt2: thirty twenty forty
+    e.g. ... , after post - [analysis]  gpt2: the and it
+    e.g. ... the antiquated three - [level]  gpt2: and the a
+    e.g. ... sent a get - [well]  gpt2: and a the
+    e.g. ... get - well - [soon]  gpt2: to message email
+
+casual: 9 of 1644 scored words come right after '-' (0.5%)
+  model       after -  all others
+  bigram        0.000       0.169
+  trigram       0.111       0.171
+  gpt2          0.222       0.266
+    e.g. ... , united kingdom - [may]  gpt2: and the i
+    e.g. ... lovely - [just]  gpt2: and the a
+    e.g. ... the food expo - [abj]  gpt2: how what and
+    e.g. ... huawei watch pre - [order]  gpt2: the and a
+    e.g. ... picks from thu - [mon]  gpt2: and the nfl
