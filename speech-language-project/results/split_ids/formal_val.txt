@@ -1430,7 +1430,6 @@ wt_val_720_5
 wt_val_721_0
 wt_val_721_1
 wt_val_721_2
-wt_val_721_4
 wt_val_721_6
 wt_val_721_7
 wt_val_721_8
@@ -3763,7 +3762,6 @@ wt_val_1798_2
 wt_val_1798_3
 wt_val_1799_0
 wt_val_1799_1
-wt_val_1799_2
 wt_val_1803_0
 wt_val_1803_1
 wt_val_1803_2

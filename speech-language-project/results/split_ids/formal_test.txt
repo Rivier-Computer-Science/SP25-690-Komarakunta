@@ -5601,7 +5601,6 @@ wt_test_2535_2
 wt_test_2535_3
 wt_test_2535_4
 wt_test_2535_5
-wt_test_2535_6
 wt_test_2535_7
 wt_test_2535_8
 wt_test_2535_9

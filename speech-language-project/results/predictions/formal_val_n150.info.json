@@ -1,7 +1,7 @@
 {
   "split": "formal_val",
   "sentences": 150,
-  "positions": 3145,
+  "positions": 3066,
   "seed": 42,
   "bigram_k": 0.003,
   "trigram_lambdas": [
@@ -23,5 +23,5 @@
   "numpy": "2.4.6",
   "platform": "Windows-10-10.0.26200-SP0",
   "cpu_count": 16,
-  "runtime_seconds": 656.8
+  "runtime_seconds": 904.3
 }

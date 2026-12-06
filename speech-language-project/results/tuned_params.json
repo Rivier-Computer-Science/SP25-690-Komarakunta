@@ -2,7 +2,7 @@
   "tuned_on": "formal_val (in-vocabulary perplexity)",
   "bigram": {
     "k": 0.003,
-    "val_perplexity": 793.0783833718334
+    "val_perplexity": 853.3186882698299
   },
   "trigram": {
     "lambdas": [
@@ -10,11 +10,11 @@
       0.4,
       0.3
     ],
-    "val_perplexity": 458.44279514657893
+    "val_perplexity": 486.76209739938696
   },
-  "val_oov_rate": 0.03032568458876439,
+  "val_oov_rate": 0.032078077749180145,
   "val_top3_sample": {
-    "bigram": 0.25533333333333336,
-    "trigram": 0.287
+    "bigram": 0.26166666666666666,
+    "trigram": 0.28933333333333333
   }
 }
