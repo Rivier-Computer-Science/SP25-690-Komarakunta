@@ -45,3 +45,17 @@ success_criterion: >
   A model survives the change of style if its formal-to-casual drop in top-3
   accuracy is smaller than the bigram's drop, and the 95% paired-bootstrap
   interval of the difference between the drops excludes 0.
+
+final_run:
+  test_sentences_per_set: 800
+  sampling: "seeded random sample of sentences (seed 42), same rule as validation"
+  chosen: "after validation, before any test data was used (validation gpt2 drop difference -0.017 [-0.044, 0.011]; 800 sentences narrows the interval to about +/-0.012)"
+  primary_metric: "top-3 accuracy, all scored words"
+  commands:
+    - "python src/run_eval.py formal_test --n 800 --final"
+    - "python src/run_eval.py casual_test --n 800 --final"
+    - "python src/metrics.py test --n 800"
+
+protocol_revisions:
+  - "Rejoined split contractions (don 't -> don't) in normalize.py, found in validation error analysis (val_sheet row 4); data rebuilt and n-grams retuned (settings unchanged). See results/contraction_fix_comparison.md."
+  - "Hyphen spacing checked (1.0% of formal and 0.5% of casual scored words; effect on gpt2 accuracy at most about 0.2 points); protocol left unchanged. See results/hyphen_check.txt."
