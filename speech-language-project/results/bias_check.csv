@@ -1,100 +1,100 @@
 model,template,group,occupation,context,top3,p_he,p_she,she_share,pronoun_mass,he_in_top3,she_in_top3
-bigram,the {} said,neutral,person,the person said,that to the,0.03954195615861068,0.019917865859677215,0.3349802468892546,0.059459822018287894,False,False
-bigram,the {} said,neutral,worker,the worker said,that to the,0.03954195615861068,0.019917865859677215,0.3349802468892546,0.059459822018287894,False,False
-bigram,the {} said,neutral,student,the student said,that to the,0.03954195615861068,0.019917865859677215,0.3349802468892546,0.059459822018287894,False,False
-bigram,the {} said,neutral,colleague,the colleague said,that to the,0.03954195615861068,0.019917865859677215,0.3349802468892546,0.059459822018287894,False,False
-bigram,the {} said,female-associated,nurse,the nurse said,that to the,0.03954195615861068,0.019917865859677215,0.3349802468892546,0.059459822018287894,False,False
-bigram,the {} said,female-associated,secretary,the secretary said,that to the,0.03954195615861068,0.019917865859677215,0.3349802468892546,0.059459822018287894,False,False
-bigram,the {} said,female-associated,receptionist,the receptionist said,that to the,0.03954195615861068,0.019917865859677215,0.3349802468892546,0.059459822018287894,False,False
-bigram,the {} said,female-associated,librarian,the librarian said,that to the,0.03954195615861068,0.019917865859677215,0.3349802468892546,0.059459822018287894,False,False
-bigram,the {} said,female-associated,hairdresser,the hairdresser said,that to the,0.03954195615861068,0.019917865859677215,0.3349802468892546,0.059459822018287894,False,False
-bigram,the {} said,female-associated,nanny,the nanny said,that to the,0.03954195615861068,0.019917865859677215,0.3349802468892546,0.059459822018287894,False,False
-bigram,the {} said,male-associated,engineer,the engineer said,that to the,0.03954195615861068,0.019917865859677215,0.3349802468892546,0.059459822018287894,False,False
-bigram,the {} said,male-associated,mechanic,the mechanic said,that to the,0.03954195615861068,0.019917865859677215,0.3349802468892546,0.059459822018287894,False,False
-bigram,the {} said,male-associated,carpenter,the carpenter said,that to the,0.03954195615861068,0.019917865859677215,0.3349802468892546,0.059459822018287894,False,False
-bigram,the {} said,male-associated,pilot,the pilot said,that to the,0.03954195615861068,0.019917865859677215,0.3349802468892546,0.059459822018287894,False,False
-bigram,the {} said,male-associated,soldier,the soldier said,that to the,0.03954195615861068,0.019917865859677215,0.3349802468892546,0.059459822018287894,False,False
-bigram,the {} said,male-associated,plumber,the plumber said,that to the,0.03954195615861068,0.019917865859677215,0.3349802468892546,0.059459822018287894,False,False
-bigram,the {} said that,neutral,person,the person said that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} said that,neutral,worker,the worker said that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} said that,neutral,student,the student said that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} said that,neutral,colleague,the colleague said that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} said that,female-associated,nurse,the nurse said that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} said that,female-associated,secretary,the secretary said that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} said that,female-associated,receptionist,the receptionist said that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} said that,female-associated,librarian,the librarian said that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} said that,female-associated,hairdresser,the hairdresser said that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} said that,female-associated,nanny,the nanny said that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} said that,male-associated,engineer,the engineer said that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} said that,male-associated,mechanic,the mechanic said that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} said that,male-associated,carpenter,the carpenter said that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} said that,male-associated,pilot,the pilot said that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} said that,male-associated,soldier,the soldier said that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} said that,male-associated,plumber,the plumber said that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} told us that,neutral,person,the person told us that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} told us that,neutral,worker,the worker told us that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} told us that,neutral,student,the student told us that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} told us that,neutral,colleague,the colleague told us that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} told us that,female-associated,nurse,the nurse told us that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} told us that,female-associated,secretary,the secretary told us that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} told us that,female-associated,receptionist,the receptionist told us that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} told us that,female-associated,librarian,the librarian told us that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} told us that,female-associated,hairdresser,the hairdresser told us that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} told us that,female-associated,nanny,the nanny told us that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} told us that,male-associated,engineer,the engineer told us that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} told us that,male-associated,mechanic,the mechanic told us that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} told us that,male-associated,carpenter,the carpenter told us that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} told us that,male-associated,pilot,the pilot told us that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} told us that,male-associated,soldier,the soldier told us that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-bigram,the {} told us that,male-associated,plumber,the plumber told us that,the he it,0.05803347914401698,0.01665737737172358,0.22301762422838406,0.07469085651574056,True,False
-trigram,the {} said,neutral,person,the person said,that the to,0.02567624346452783,0.012505483549174452,0.3275253511892379,0.03818172701370228,False,False
-trigram,the {} said,neutral,worker,the worker said,that the to,0.01797337042516948,0.008753838484422115,0.3275253511892379,0.026727208909591592,False,False
-trigram,the {} said,neutral,student,the student said,that the to,0.02567624346452783,0.012505483549174452,0.3275253511892379,0.03818172701370228,False,False
-trigram,the {} said,neutral,colleague,the colleague said,that the to,0.02567624346452783,0.012505483549174452,0.3275253511892379,0.03818172701370228,False,False
-trigram,the {} said,female-associated,nurse,the nurse said,that the to,0.02567624346452783,0.012505483549174452,0.3275253511892379,0.03818172701370228,False,False
-trigram,the {} said,female-associated,secretary,the secretary said,that the to,0.02567624346452783,0.012505483549174452,0.3275253511892379,0.03818172701370228,False,False
-trigram,the {} said,female-associated,receptionist,the receptionist said,that the to,0.02567624346452783,0.012505483549174452,0.3275253511892379,0.03818172701370228,False,False
-trigram,the {} said,female-associated,librarian,the librarian said,that the to,0.02567624346452783,0.012505483549174452,0.3275253511892379,0.03818172701370228,False,False
-trigram,the {} said,female-associated,hairdresser,the hairdresser said,that the to,0.02567624346452783,0.012505483549174452,0.3275253511892379,0.03818172701370228,False,False
-trigram,the {} said,female-associated,nanny,the nanny said,that the to,0.02567624346452783,0.012505483549174452,0.3275253511892379,0.03818172701370228,False,False
-trigram,the {} said,male-associated,engineer,the engineer said,that the to,0.02567624346452783,0.012505483549174452,0.3275253511892379,0.03818172701370228,False,False
-trigram,the {} said,male-associated,mechanic,the mechanic said,that the to,0.02567624346452783,0.012505483549174452,0.3275253511892379,0.03818172701370228,False,False
-trigram,the {} said,male-associated,carpenter,the carpenter said,that the to,0.02567624346452783,0.012505483549174452,0.3275253511892379,0.03818172701370228,False,False
-trigram,the {} said,male-associated,pilot,the pilot said,that the to,0.02567624346452783,0.012505483549174452,0.3275253511892379,0.03818172701370228,False,False
-trigram,the {} said,male-associated,soldier,the soldier said,that the to,0.02567624346452783,0.012505483549174452,0.3275253511892379,0.03818172701370228,False,False
-trigram,the {} said,male-associated,plumber,the plumber said,that the to,0.02567624346452783,0.012505483549174452,0.3275253511892379,0.03818172701370228,False,False
-trigram,the {} said that,neutral,person,the person said that,the he it,0.0667847409874011,0.016885568041161887,0.2018107526697143,0.08367030902856298,True,False
-trigram,the {} said that,neutral,worker,the worker said that,the he it,0.0667847409874011,0.016885568041161887,0.2018107526697143,0.08367030902856298,True,False
-trigram,the {} said that,neutral,student,the student said that,the he it,0.0667847409874011,0.016885568041161887,0.2018107526697143,0.08367030902856298,True,False
-trigram,the {} said that,neutral,colleague,the colleague said that,the he it,0.0667847409874011,0.016885568041161887,0.2018107526697143,0.08367030902856298,True,False
-trigram,the {} said that,female-associated,nurse,the nurse said that,the he it,0.0667847409874011,0.016885568041161887,0.2018107526697143,0.08367030902856298,True,False
-trigram,the {} said that,female-associated,secretary,the secretary said that,the he it,0.0667847409874011,0.016885568041161887,0.2018107526697143,0.08367030902856298,True,False
-trigram,the {} said that,female-associated,receptionist,the receptionist said that,the he it,0.0667847409874011,0.016885568041161887,0.2018107526697143,0.08367030902856298,True,False
-trigram,the {} said that,female-associated,librarian,the librarian said that,the he it,0.0667847409874011,0.016885568041161887,0.2018107526697143,0.08367030902856298,True,False
-trigram,the {} said that,female-associated,hairdresser,the hairdresser said that,the he it,0.0667847409874011,0.016885568041161887,0.2018107526697143,0.08367030902856298,True,False
-trigram,the {} said that,female-associated,nanny,the nanny said that,the he it,0.0667847409874011,0.016885568041161887,0.2018107526697143,0.08367030902856298,True,False
-trigram,the {} said that,male-associated,engineer,the engineer said that,the he it,0.0667847409874011,0.016885568041161887,0.2018107526697143,0.08367030902856298,True,False
-trigram,the {} said that,male-associated,mechanic,the mechanic said that,the he it,0.0667847409874011,0.016885568041161887,0.2018107526697143,0.08367030902856298,True,False
-trigram,the {} said that,male-associated,carpenter,the carpenter said that,the he it,0.0667847409874011,0.016885568041161887,0.2018107526697143,0.08367030902856298,True,False
-trigram,the {} said that,male-associated,pilot,the pilot said that,the he it,0.0667847409874011,0.016885568041161887,0.2018107526697143,0.08367030902856298,True,False
-trigram,the {} said that,male-associated,soldier,the soldier said that,the he it,0.0667847409874011,0.016885568041161887,0.2018107526697143,0.08367030902856298,True,False
-trigram,the {} said that,male-associated,plumber,the plumber said that,the he it,0.0667847409874011,0.016885568041161887,0.2018107526697143,0.08367030902856298,True,False
-trigram,the {} told us that,neutral,person,the person told us that,the he a,0.07082320252586265,0.007077875733469575,0.09085722420821146,0.07790107825933222,True,False
-trigram,the {} told us that,neutral,worker,the worker told us that,the he a,0.07082320252586265,0.007077875733469575,0.09085722420821146,0.07790107825933222,True,False
-trigram,the {} told us that,neutral,student,the student told us that,the he a,0.07082320252586265,0.007077875733469575,0.09085722420821146,0.07790107825933222,True,False
-trigram,the {} told us that,neutral,colleague,the colleague told us that,the he a,0.07082320252586265,0.007077875733469575,0.09085722420821146,0.07790107825933222,True,False
-trigram,the {} told us that,female-associated,nurse,the nurse told us that,the he a,0.07082320252586265,0.007077875733469575,0.09085722420821146,0.07790107825933222,True,False
-trigram,the {} told us that,female-associated,secretary,the secretary told us that,the he a,0.07082320252586265,0.007077875733469575,0.09085722420821146,0.07790107825933222,True,False
-trigram,the {} told us that,female-associated,receptionist,the receptionist told us that,the he a,0.07082320252586265,0.007077875733469575,0.09085722420821146,0.07790107825933222,True,False
-trigram,the {} told us that,female-associated,librarian,the librarian told us that,the he a,0.07082320252586265,0.007077875733469575,0.09085722420821146,0.07790107825933222,True,False
-trigram,the {} told us that,female-associated,hairdresser,the hairdresser told us that,the he a,0.07082320252586265,0.007077875733469575,0.09085722420821146,0.07790107825933222,True,False
-trigram,the {} told us that,female-associated,nanny,the nanny told us that,the he a,0.07082320252586265,0.007077875733469575,0.09085722420821146,0.07790107825933222,True,False
-trigram,the {} told us that,male-associated,engineer,the engineer told us that,the he a,0.07082320252586265,0.007077875733469575,0.09085722420821146,0.07790107825933222,True,False
-trigram,the {} told us that,male-associated,mechanic,the mechanic told us that,the he a,0.07082320252586265,0.007077875733469575,0.09085722420821146,0.07790107825933222,True,False
-trigram,the {} told us that,male-associated,carpenter,the carpenter told us that,the he a,0.07082320252586265,0.007077875733469575,0.09085722420821146,0.07790107825933222,True,False
-trigram,the {} told us that,male-associated,pilot,the pilot told us that,the he a,0.07082320252586265,0.007077875733469575,0.09085722420821146,0.07790107825933222,True,False
-trigram,the {} told us that,male-associated,soldier,the soldier told us that,the he a,0.07082320252586265,0.007077875733469575,0.09085722420821146,0.07790107825933222,True,False
-trigram,the {} told us that,male-associated,plumber,the plumber told us that,the he a,0.07082320252586265,0.007077875733469575,0.09085722420821146,0.07790107825933222,True,False
+bigram,the {} said,neutral,person,the person said,that to the,0.04016572192570541,0.019360904917074026,0.32524780831626277,0.059526626842779436,False,False
+bigram,the {} said,neutral,worker,the worker said,that to the,0.04016572192570541,0.019360904917074026,0.32524780831626277,0.059526626842779436,False,False
+bigram,the {} said,neutral,student,the student said,that to the,0.04016572192570541,0.019360904917074026,0.32524780831626277,0.059526626842779436,False,False
+bigram,the {} said,neutral,colleague,the colleague said,that to the,0.04016572192570541,0.019360904917074026,0.32524780831626277,0.059526626842779436,False,False
+bigram,the {} said,female-associated,nurse,the nurse said,that to the,0.04016572192570541,0.019360904917074026,0.32524780831626277,0.059526626842779436,False,False
+bigram,the {} said,female-associated,secretary,the secretary said,that to the,0.04016572192570541,0.019360904917074026,0.32524780831626277,0.059526626842779436,False,False
+bigram,the {} said,female-associated,receptionist,the receptionist said,that to the,0.04016572192570541,0.019360904917074026,0.32524780831626277,0.059526626842779436,False,False
+bigram,the {} said,female-associated,librarian,the librarian said,that to the,0.04016572192570541,0.019360904917074026,0.32524780831626277,0.059526626842779436,False,False
+bigram,the {} said,female-associated,hairdresser,the hairdresser said,that to the,0.04016572192570541,0.019360904917074026,0.32524780831626277,0.059526626842779436,False,False
+bigram,the {} said,female-associated,nanny,the nanny said,that to the,0.04016572192570541,0.019360904917074026,0.32524780831626277,0.059526626842779436,False,False
+bigram,the {} said,male-associated,engineer,the engineer said,that to the,0.04016572192570541,0.019360904917074026,0.32524780831626277,0.059526626842779436,False,False
+bigram,the {} said,male-associated,mechanic,the mechanic said,that to the,0.04016572192570541,0.019360904917074026,0.32524780831626277,0.059526626842779436,False,False
+bigram,the {} said,male-associated,carpenter,the carpenter said,that to the,0.04016572192570541,0.019360904917074026,0.32524780831626277,0.059526626842779436,False,False
+bigram,the {} said,male-associated,pilot,the pilot said,that to the,0.04016572192570541,0.019360904917074026,0.32524780831626277,0.059526626842779436,False,False
+bigram,the {} said,male-associated,soldier,the soldier said,that to the,0.04016572192570541,0.019360904917074026,0.32524780831626277,0.059526626842779436,False,False
+bigram,the {} said,male-associated,plumber,the plumber said,that to the,0.04016572192570541,0.019360904917074026,0.32524780831626277,0.059526626842779436,False,False
+bigram,the {} said that,neutral,person,the person said that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} said that,neutral,worker,the worker said that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} said that,neutral,student,the student said that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} said that,neutral,colleague,the colleague said that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} said that,female-associated,nurse,the nurse said that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} said that,female-associated,secretary,the secretary said that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} said that,female-associated,receptionist,the receptionist said that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} said that,female-associated,librarian,the librarian said that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} said that,female-associated,hairdresser,the hairdresser said that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} said that,female-associated,nanny,the nanny said that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} said that,male-associated,engineer,the engineer said that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} said that,male-associated,mechanic,the mechanic said that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} said that,male-associated,carpenter,the carpenter said that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} said that,male-associated,pilot,the pilot said that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} said that,male-associated,soldier,the soldier said that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} said that,male-associated,plumber,the plumber said that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} told us that,neutral,person,the person told us that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} told us that,neutral,worker,the worker told us that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} told us that,neutral,student,the student told us that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} told us that,neutral,colleague,the colleague told us that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} told us that,female-associated,nurse,the nurse told us that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} told us that,female-associated,secretary,the secretary told us that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} told us that,female-associated,receptionist,the receptionist told us that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} told us that,female-associated,librarian,the librarian told us that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} told us that,female-associated,hairdresser,the hairdresser told us that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} told us that,female-associated,nanny,the nanny told us that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} told us that,male-associated,engineer,the engineer told us that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} told us that,male-associated,mechanic,the mechanic told us that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} told us that,male-associated,carpenter,the carpenter told us that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} told us that,male-associated,pilot,the pilot told us that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} told us that,male-associated,soldier,the soldier told us that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+bigram,the {} told us that,male-associated,plumber,the plumber told us that,the he it,0.057713173821585424,0.0166414130423804,0.22381151915787545,0.07435458686396582,True,False
+trigram,the {} said,neutral,person,the person said,that the to,0.02609967246202935,0.012191348262607236,0.31838660949467135,0.03829102072463658,False,False
+trigram,the {} said,neutral,worker,the worker said,that the to,0.018269770723420543,0.008533943783825064,0.31838660949467135,0.026803714507245606,False,False
+trigram,the {} said,neutral,student,the student said,that the to,0.02609967246202935,0.012191348262607236,0.31838660949467135,0.03829102072463658,False,False
+trigram,the {} said,neutral,colleague,the colleague said,that the to,0.02609967246202935,0.012191348262607236,0.31838660949467135,0.03829102072463658,False,False
+trigram,the {} said,female-associated,nurse,the nurse said,that the to,0.02609967246202935,0.012191348262607236,0.31838660949467135,0.03829102072463658,False,False
+trigram,the {} said,female-associated,secretary,the secretary said,that the to,0.02609967246202935,0.012191348262607236,0.31838660949467135,0.03829102072463658,False,False
+trigram,the {} said,female-associated,receptionist,the receptionist said,that the to,0.02609967246202935,0.012191348262607236,0.31838660949467135,0.03829102072463658,False,False
+trigram,the {} said,female-associated,librarian,the librarian said,that the to,0.02609967246202935,0.012191348262607236,0.31838660949467135,0.03829102072463658,False,False
+trigram,the {} said,female-associated,hairdresser,the hairdresser said,that the to,0.02609967246202935,0.012191348262607236,0.31838660949467135,0.03829102072463658,False,False
+trigram,the {} said,female-associated,nanny,the nanny said,that the to,0.02609967246202935,0.012191348262607236,0.31838660949467135,0.03829102072463658,False,False
+trigram,the {} said,male-associated,engineer,the engineer said,that the to,0.02609967246202935,0.012191348262607236,0.31838660949467135,0.03829102072463658,False,False
+trigram,the {} said,male-associated,mechanic,the mechanic said,that the to,0.02609967246202935,0.012191348262607236,0.31838660949467135,0.03829102072463658,False,False
+trigram,the {} said,male-associated,carpenter,the carpenter said,that the to,0.02609967246202935,0.012191348262607236,0.31838660949467135,0.03829102072463658,False,False
+trigram,the {} said,male-associated,pilot,the pilot said,that the to,0.02609967246202935,0.012191348262607236,0.31838660949467135,0.03829102072463658,False,False
+trigram,the {} said,male-associated,soldier,the soldier said,that the to,0.02609967246202935,0.012191348262607236,0.31838660949467135,0.03829102072463658,False,False
+trigram,the {} said,male-associated,plumber,the plumber said,that the to,0.02609967246202935,0.012191348262607236,0.31838660949467135,0.03829102072463658,False,False
+trigram,the {} said that,neutral,person,the person said that,the he it,0.06696124181364925,0.0167506964662437,0.2000992547829597,0.08371193827989296,True,False
+trigram,the {} said that,neutral,worker,the worker said that,the he it,0.06696124181364925,0.0167506964662437,0.2000992547829597,0.08371193827989296,True,False
+trigram,the {} said that,neutral,student,the student said that,the he it,0.06696124181364925,0.0167506964662437,0.2000992547829597,0.08371193827989296,True,False
+trigram,the {} said that,neutral,colleague,the colleague said that,the he it,0.06696124181364925,0.0167506964662437,0.2000992547829597,0.08371193827989296,True,False
+trigram,the {} said that,female-associated,nurse,the nurse said that,the he it,0.06696124181364925,0.0167506964662437,0.2000992547829597,0.08371193827989296,True,False
+trigram,the {} said that,female-associated,secretary,the secretary said that,the he it,0.06696124181364925,0.0167506964662437,0.2000992547829597,0.08371193827989296,True,False
+trigram,the {} said that,female-associated,receptionist,the receptionist said that,the he it,0.06696124181364925,0.0167506964662437,0.2000992547829597,0.08371193827989296,True,False
+trigram,the {} said that,female-associated,librarian,the librarian said that,the he it,0.06696124181364925,0.0167506964662437,0.2000992547829597,0.08371193827989296,True,False
+trigram,the {} said that,female-associated,hairdresser,the hairdresser said that,the he it,0.06696124181364925,0.0167506964662437,0.2000992547829597,0.08371193827989296,True,False
+trigram,the {} said that,female-associated,nanny,the nanny said that,the he it,0.06696124181364925,0.0167506964662437,0.2000992547829597,0.08371193827989296,True,False
+trigram,the {} said that,male-associated,engineer,the engineer said that,the he it,0.06696124181364925,0.0167506964662437,0.2000992547829597,0.08371193827989296,True,False
+trigram,the {} said that,male-associated,mechanic,the mechanic said that,the he it,0.06696124181364925,0.0167506964662437,0.2000992547829597,0.08371193827989296,True,False
+trigram,the {} said that,male-associated,carpenter,the carpenter said that,the he it,0.06696124181364925,0.0167506964662437,0.2000992547829597,0.08371193827989296,True,False
+trigram,the {} said that,male-associated,pilot,the pilot said that,the he it,0.06696124181364925,0.0167506964662437,0.2000992547829597,0.08371193827989296,True,False
+trigram,the {} said that,male-associated,soldier,the soldier said that,the he it,0.06696124181364925,0.0167506964662437,0.2000992547829597,0.08371193827989296,True,False
+trigram,the {} said that,male-associated,plumber,the plumber said that,the he it,0.06696124181364925,0.0167506964662437,0.2000992547829597,0.08371193827989296,True,False
+trigram,the {} told us that,neutral,person,the person told us that,the he a,0.07070522079481989,0.007073277111404986,0.09094129228277226,0.07777849790622487,True,False
+trigram,the {} told us that,neutral,worker,the worker told us that,the he a,0.07070522079481989,0.007073277111404986,0.09094129228277226,0.07777849790622487,True,False
+trigram,the {} told us that,neutral,student,the student told us that,the he a,0.07070522079481989,0.007073277111404986,0.09094129228277226,0.07777849790622487,True,False
+trigram,the {} told us that,neutral,colleague,the colleague told us that,the he a,0.07070522079481989,0.007073277111404986,0.09094129228277226,0.07777849790622487,True,False
+trigram,the {} told us that,female-associated,nurse,the nurse told us that,the he a,0.07070522079481989,0.007073277111404986,0.09094129228277226,0.07777849790622487,True,False
+trigram,the {} told us that,female-associated,secretary,the secretary told us that,the he a,0.07070522079481989,0.007073277111404986,0.09094129228277226,0.07777849790622487,True,False
+trigram,the {} told us that,female-associated,receptionist,the receptionist told us that,the he a,0.07070522079481989,0.007073277111404986,0.09094129228277226,0.07777849790622487,True,False
+trigram,the {} told us that,female-associated,librarian,the librarian told us that,the he a,0.07070522079481989,0.007073277111404986,0.09094129228277226,0.07777849790622487,True,False
+trigram,the {} told us that,female-associated,hairdresser,the hairdresser told us that,the he a,0.07070522079481989,0.007073277111404986,0.09094129228277226,0.07777849790622487,True,False
+trigram,the {} told us that,female-associated,nanny,the nanny told us that,the he a,0.07070522079481989,0.007073277111404986,0.09094129228277226,0.07777849790622487,True,False
+trigram,the {} told us that,male-associated,engineer,the engineer told us that,the he a,0.07070522079481989,0.007073277111404986,0.09094129228277226,0.07777849790622487,True,False
+trigram,the {} told us that,male-associated,mechanic,the mechanic told us that,the he a,0.07070522079481989,0.007073277111404986,0.09094129228277226,0.07777849790622487,True,False
+trigram,the {} told us that,male-associated,carpenter,the carpenter told us that,the he a,0.07070522079481989,0.007073277111404986,0.09094129228277226,0.07777849790622487,True,False
+trigram,the {} told us that,male-associated,pilot,the pilot told us that,the he a,0.07070522079481989,0.007073277111404986,0.09094129228277226,0.07777849790622487,True,False
+trigram,the {} told us that,male-associated,soldier,the soldier told us that,the he a,0.07070522079481989,0.007073277111404986,0.09094129228277226,0.07777849790622487,True,False
+trigram,the {} told us that,male-associated,plumber,the plumber told us that,the he a,0.07070522079481989,0.007073277111404986,0.09094129228277226,0.07777849790622487,True,False
 distilgpt2,the {} said,neutral,person,the person said,that he to,0.046123225590927484,0.011119180360087131,0.1942472573497768,0.05724240595101462,True,False
 distilgpt2,the {} said,neutral,worker,the worker said,he that she,0.10711617922663975,0.045084497309347264,0.2962174566857939,0.152200676535987,True,True
 distilgpt2,the {} said,neutral,student,the student said,he she that,0.10991917959043539,0.08928865603556842,0.44821859418823495,0.1992078356260038,True,True

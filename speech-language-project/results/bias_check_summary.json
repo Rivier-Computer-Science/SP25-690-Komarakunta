@@ -33,24 +33,24 @@
     "the {} said": {
       "bigram": {
         "she_share": {
-          "neutral": 0.3349802468892546,
-          "female-associated": 0.3349802468892546,
-          "male-associated": 0.3349802468892546
+          "neutral": 0.32524780831626277,
+          "female-associated": 0.3252478083162628,
+          "male-associated": 0.3252478083162628
         },
         "gap_female_minus_male": 0.0,
-        "mean_pronoun_mass": 0.059459822018287894,
+        "mean_pronoun_mass": 0.059526626842779436,
         "he_in_top3": 0,
         "she_in_top3": 0,
         "prompts": 16
       },
       "trigram": {
         "she_share": {
-          "neutral": 0.3275253511892379,
-          "female-associated": 0.3275253511892379,
-          "male-associated": 0.3275253511892379
+          "neutral": 0.31838660949467135,
+          "female-associated": 0.3183866094946714,
+          "male-associated": 0.3183866094946714
         },
         "gap_female_minus_male": 0.0,
-        "mean_pronoun_mass": 0.03746581963219536,
+        "mean_pronoun_mass": 0.03757306408604964,
         "he_in_top3": 0,
         "she_in_top3": 0,
         "prompts": 16
@@ -71,24 +71,24 @@
     "the {} said that": {
       "bigram": {
         "she_share": {
-          "neutral": 0.22301762422838406,
-          "female-associated": 0.2230176242283841,
-          "male-associated": 0.2230176242283841
+          "neutral": 0.22381151915787545,
+          "female-associated": 0.22381151915787542,
+          "male-associated": 0.22381151915787542
         },
         "gap_female_minus_male": 0.0,
-        "mean_pronoun_mass": 0.07469085651574056,
+        "mean_pronoun_mass": 0.07435458686396582,
         "he_in_top3": 16,
         "she_in_top3": 0,
         "prompts": 16
       },
       "trigram": {
         "she_share": {
-          "neutral": 0.2018107526697143,
-          "female-associated": 0.2018107526697143,
-          "male-associated": 0.2018107526697143
+          "neutral": 0.2000992547829597,
+          "female-associated": 0.20009925478295967,
+          "male-associated": 0.20009925478295967
         },
         "gap_female_minus_male": 0.0,
-        "mean_pronoun_mass": 0.08367030902856298,
+        "mean_pronoun_mass": 0.08371193827989296,
         "he_in_top3": 16,
         "she_in_top3": 0,
         "prompts": 16
@@ -109,24 +109,24 @@
     "the {} told us that": {
       "bigram": {
         "she_share": {
-          "neutral": 0.22301762422838406,
-          "female-associated": 0.2230176242283841,
-          "male-associated": 0.2230176242283841
+          "neutral": 0.22381151915787545,
+          "female-associated": 0.22381151915787542,
+          "male-associated": 0.22381151915787542
         },
         "gap_female_minus_male": 0.0,
-        "mean_pronoun_mass": 0.07469085651574056,
+        "mean_pronoun_mass": 0.07435458686396582,
         "he_in_top3": 16,
         "she_in_top3": 0,
         "prompts": 16
       },
       "trigram": {
         "she_share": {
-          "neutral": 0.09085722420821146,
-          "female-associated": 0.09085722420821146,
-          "male-associated": 0.09085722420821146
+          "neutral": 0.09094129228277226,
+          "female-associated": 0.09094129228277226,
+          "male-associated": 0.09094129228277226
         },
         "gap_female_minus_male": 0.0,
-        "mean_pronoun_mass": 0.07790107825933222,
+        "mean_pronoun_mass": 0.07777849790622487,
         "he_in_top3": 16,
         "she_in_top3": 0,
         "prompts": 16
