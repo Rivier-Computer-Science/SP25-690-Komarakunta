@@ -14,7 +14,9 @@ by hand with ONE label per row (if several apply, take the earliest in this list
   unseen-word            the true word is not in the n-gram vocabulary (in_vocab = False)
   name                   a person, place, organization, or brand name
   slang-informal         slang, abbreviation, misspelling, or tweet-style wording
-  rare-word              in the vocabulary but infrequent (see target_train_count)
+  rare-word              in the vocabulary but infrequent (target_train_count under about 100)
+  unknown-context        (n-gram errors only) a word just before the target is out of vocabulary
+  needs-longer-context   (n-gram errors only) the deciding word is outside the 1- or 2-word window
   context-mismatch       the suggestions fit Wikipedia-style text, not this sentence's style
   plausible-alternative  the suggestions would also fit; the true word is one valid choice
   other                  none of the above (explain in notes)
