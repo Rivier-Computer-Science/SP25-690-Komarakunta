@@ -66,7 +66,7 @@ distilgpt2 : http, to, https
 
 Input      : 'the war ended. the'
 Context    : the
-bigram     : first, game, song
+bigram     : first, united, song
 trigram    : the, first, of
 distilgpt2 : first, world, same
 
@@ -86,7 +86,7 @@ Note       : the sentence just ended: suggesting how a new sentence may start
 
 Input      : 'the the the the the the the the the the the the the the the the the th...'
 Context    : ... the the the the the the the the the the the the
-bigram     : first, game, song
+bigram     : first, united, song
 trigram    : new, the, grand
 distilgpt2 : the, a, an
 Note       : long input: using the last 100 tokens
